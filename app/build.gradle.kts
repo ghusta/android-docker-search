@@ -8,6 +8,7 @@ plugins {
 android {
     namespace = "fr.husta.android.dockersearch"
     compileSdk = 37
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "fr.husta.android.dockersearch"
